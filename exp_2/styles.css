@@ -1,0 +1,318 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap");
+
+:root {
+  /* Colors */
+  --primary-blue: #1e40ff;
+  --primary-red: #dc3545;
+  --text-primary: #000;
+  --text-secondary: #6b7280;
+  --bg-light: #f5f5f5;
+  --bg-white: #fff;
+  --border-light: #d1d5db;
+  --error-red: #dc3545;
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap");
+
+:root {
+  --blue: #1e40ff;
+  --red: #dc3545;
+  --green: #22c55e;
+
+  --text-main: #000;
+  --text-muted: #6b7280;
+
+  --bg-page: #f5f5f5;
+  --bg-card: #fff;
+
+  --border: #d1d5db;
+
+  --xs: 8px;
+  --sm: 12px;
+  --md: 20px;
+  --lg: 30px;
+  --xl: 40px;
+
+  --r-sm: 6px;
+  --r-md: 8px;
+
+  --fs-sm: 16px;
+  --fs-md: 18px;
+  --fs-lg: 28px;
+  --fs-xl: 36px;
+
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--bg-page);
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: var(--md);
+}
+
+.banking-container {
+  width: 400px;
+  background: var(--bg-card);
+  border-radius: var(--r-md);
+  padding: var(--xl);
+}
+
+.balance-display {
+  text-align: center;
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  margin-bottom: var(--lg);
+  color: var(--text-main);
+}
+
+.banking-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--md);
+}
+
+.input-label {
+  font-size: var(--fs-md);
+  margin-bottom: var(--xs);
+  display: block;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px;
+  font-size: var(--fs-sm);
+  border-radius: var(--r-sm);
+  border: 1px solid var(--border);
+}
+
+.input-field:focus {
+  outline: none;
+}
+
+.input-field.valid {
+  border-color: var(--green);
+  outline: 2px solid var(--green);
+}
+
+.input-field:invalid {
+  border-color: var(--red);
+}
+
+.actions {
+  display: flex;
+  gap: var(--sm);
+}
+
+.btn {
+  flex: 1;
+  padding: 14px;
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: #fff;
+  border: none;
+  border-radius: var(--r-sm);
+  cursor: pointer;
+}
+
+.btn-deposit {
+  background: var(--blue);
+}
+
+.btn-withdrawal {
+  background: var(--red);
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.error-message {
+  text-align: center;
+  font-size: var(--fs-md);
+  font-weight: 500;
+  color: var(--red);
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .banking-container {
+    width: 100%;
+    padding: 25px;
+  }
+
+  .balance-display {
+    font-size: var(--fs-lg);
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}
+
+  /* Spacing */
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 20px;
+  --spacing-lg: 30px;
+  --spacing-xl: 40px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+
+  /* Font Sizes */
+  --font-sm: 16px;
+  --font-md: 18px;
+  --font-lg: 28px;
+  --font-xl: 36px;
+
+  /* Fonts */
+  --font-primary: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto",
+    sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-primary);
+  background: var(--bg-light);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--spacing-md);
+}
+
+.banking-container {
+  background: var(--bg-white);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-xl);
+  width: 400px;
+}
+
+.balance-display {
+  font-size: var(--font-xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.banking-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-section {
+  margin-bottom: var(--spacing-md);
+}
+
+.input-label {
+  display: block;
+  color: var(--text-primary);
+  font-size: var(--font-md);
+  font-weight: 400;
+  margin-bottom: var(--spacing-xs);
+}
+
+.input-field {
+  width: calc(100% - 26px);
+  padding: 12px;
+  border: 1px solid var(--error-red);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-primary);
+  font-size: var(--font-sm);
+  color: var(--text-primary);
+  background: var(--bg-white);
+}
+
+.input-field.valid {
+  border-color: #22c55e;
+}
+
+.input-field:focus {
+  outline: none;
+}
+
+.input-field.valid:focus {
+  border-color: #22c55e;
+  outline: 2px solid #22c55e;
+  outline-offset: 0;
+}
+
+.input-field:invalid {
+  border-color: var(--error-red);
+}
+
+.input-field:invalid:focus {
+  outline: 2px solid var(--error-red);
+  border-color: var(--error-red);
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+.btn {
+  padding: 14px 24px;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-md);
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--bg-white);
+}
+
+.btn-deposit {
+  background: var(--primary-blue);
+}
+
+.btn-deposit:hover {
+  opacity: 0.9;
+}
+
+.btn-withdrawal {
+  background: var(--primary-red);
+}
+
+.btn-withdrawal:hover {
+  opacity: 0.9;
+}
+
+.error-message {
+  color: var(--error-red);
+  font-size: var(--font-md);
+  text-align: center;
+  font-weight: 500;
+  display: block;
+}
+
+/* Responsive Design */
+@media (min-width: 480px) {
+  .banking-container {
+    padding: 25px;
+    width: calc(100% - 52px);
+  }
+
+  .balance-display {
+    font-size: var(--font-lg);
+  }
+
+  .actions {
+    grid-template-columns: 1fr;
+  }
+}
